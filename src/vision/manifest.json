@@ -1,0 +1,39 @@
+{
+  "files": {
+    "detectorGpu": {
+      "file": "cat-detector-fp16.onnx",
+      "bytes": 65762640,
+      "sha256": "955446fe4e954114425d5bab338e5cafc0c49f6d7effd2f43f683fce0f78a132"
+    },
+    "detectorGpu32": {
+      "file": "cat-detector-fp32.onnx",
+      "bytes": 65875181,
+      "sha256": "d5ce8cb8327c8af6ad09ee8a7d50e294c7bd5abe4e508e6ebcac673067cea336"
+    },
+    "detectorCpu": {
+      "file": "cat-detector-int8.onnx",
+      "bytes": 41880139,
+      "sha256": "c941d0722d429ecd28c95fcbd7b331bf2617fdf58f938985a00be9de1f1bccbc"
+    },
+    "faceLocator": {
+      "file": "cat-face-locator.onnx",
+      "bytes": 17333038,
+      "sha256": "90d9ba384190b94b6efa32bc6603180551fb09de2407011458a57d46c6848bd7"
+    },
+    "faceMesh": {
+      "file": "cat-face-mesh.onnx",
+      "bytes": 11704640,
+      "sha256": "07368b02ce7bd5808e0546330d045322f2ede06fc4c76f00c3ec16f51f785bc3"
+    },
+    "sound": {
+      "file": "yamnet.onnx",
+      "bytes": 5077514,
+      "sha256": "da97f648ccf63823468114f55f81f40b06113da840b823c6574811cfbf9a4b8a"
+    },
+    "pose": {
+      "file": "cat-pose.onnx",
+      "bytes": 27258926,
+      "sha256": "10c1cead724536dbd573502ed0b636b7ce56744199cd16e44fa12154c4b245fc"
+    }
+  }
+}
